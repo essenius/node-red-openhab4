@@ -52,7 +52,7 @@ describe('openhabConnection tests', function () {
             constructor(url, dependencies) {
                 this.url = url;
                 this.dependencies = dependencies;
-                this.start = sinon.spy();
+                this.start = sinon.stub().resolves();
                 this.close = sinon.spy();
             }
 

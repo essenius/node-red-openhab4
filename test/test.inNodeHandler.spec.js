@@ -119,7 +119,7 @@ describe('inNodeHandler', function () {
             { fill: 'red', shape: 'ring', text: '[12:34:56] no controller' },
             'node.status called with no controller'
         );
-        expect(inNodeHandler.cleanup(), 'Cleanup should succeed').to.not.throw;
+        inNodeHandler.cleanup();
         expect(node.off.callCount, 'No off called').to.equal(0);
     });
 

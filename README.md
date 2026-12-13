@@ -4,7 +4,7 @@
 
 Nodes facilitating integration of [openHAB](http://www.openhab.org) with [Node-RED](http://nodered.org) v4 and higher, allowing for the use of Node Red as a rules engine for OpenHAB.
 
-Inspired by https://github.com/pdmangel/node-red-contrib-openhab2. Largely rewritten and made to work with openHAB 4+, which has a slightly different Rest API from openHAB 2, and supports authentication.
+Inspired by <https://github.com/pdmangel/node-red-contrib-openhab2>. Largely rewritten and made to work with openHAB 4+, which has a slightly different Rest API from openHAB 2, and supports authentication.
 
 ## Nodes
 
@@ -26,7 +26,7 @@ Inspired by https://github.com/pdmangel/node-red-contrib-openhab2. Largely rewri
 ## Test flow
 
 An [example flow](examples/test-flow-localhost.json) is provided. This expects the OpenHAB server at `http://localhost:8080` and uses an item called `TestItem`.
-Copy the content into the clipboard, and import it into Node-Red (via `Ctrl-i`). it will create a separate tab with a couple of flows that use all the nodes. 
+Copy the content into the clipboard, and import it into Node-Red (via `Ctrl-i`). it will create a separate tab with a couple of flows that use all the nodes.
 
 There is also a [test flow generator](examples/generate-test-flow.js) which uses environment variables for OpenHAB protocol, server, port and test item. See [development.md](docs/development.md) for more details.
 
@@ -38,7 +38,7 @@ See [development.md](docs/development.md).
 
 ### v0.2.74
 
-- Nodes openhab4-controller and openhab4-get working 
+- Nodes openhab4-controller and openhab4-get working
 - First push to GitHub
 
 ### v0.9.0
@@ -55,7 +55,7 @@ See [development.md](docs/development.md).
 
 ### v0.10.29
 
-- Major overhaul to support OpenHAB 2 and allow other concepts besides items. 
+- Major overhaul to support OpenHAB 2 and allow other concepts besides items.
 - Breaking changes: interfaces changed to be more aligned with Node-RED conventions. Now requires Node-RED 4 (Node-RED 3 is end of life).
 
 ## Dependency restrictions
