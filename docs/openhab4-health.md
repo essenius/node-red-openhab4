@@ -1,21 +1,24 @@
 ## openhab4-health
 
 Monitors the health and status of the openHAB4 controller connection.
-    
+
 ### Configuration
+
 - ***Name*** *(string)* — Optional. Auto-generated from resource name if empty.
 - **Controller** *(openhab4-controller)* — The controller to connect to.
 
 ### Outputs
 
 1. Connection Status
-  - **payload** *(string)* — `ON` (connected) or `OFF` (disconnected).
-  - **topic** *(string)* — `ConnectionStatus`.  
+
+    - **payload** *(string)* — `ON` (connected) or `OFF` (disconnected).
+    - **topic** *(string)* — `ConnectionStatus`.  
 
 2. Connection Errors
-  - **payload** *(object)* — will usually contain type (type of issue), status (HTTP status code) and a brief message.
-  - **topic** *(string)* — `GlobalError`.
-  - **context** *(object)* — More details where the issue happened, for troubleshooting. Usually contains originating node and topic.
+
+    - **payload** *(object)* — will usually contain type (type of issue), status (HTTP status code) and a brief message.
+    - **topic** *(string)* — `GlobalError`.
+    - **context** *(object)* — More details where the issue happened, for troubleshooting. Usually contains originating node and topic.
 
 ### Details
 

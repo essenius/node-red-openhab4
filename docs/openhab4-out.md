@@ -4,6 +4,7 @@ Sends commands or state updates to an openHAB item.
 Only items are supported, as things cannot receive commands or state updates via the OpenHAB REST API.
 
 ### Configuration
+
 - ***Name*** *(string)* — Optional. Auto-generated from resource name if empty.
 - **Controller** *(openhab4-controller)* — The controller to connect to.
 - ***List Filter*** *(string)* — Optional. Text to filter the item list with.
@@ -13,6 +14,7 @@ Only items are supported, as things cannot receive commands or state updates via
 - **Priority** *(string)* — Whether message properties override config properties (Message First) or vice versa.
 
 ### Inputs
+
 - ***payload*** *(string)* — The payload to send.
 - ***topic*** *(string)* — The address of the item to send the command or update to.
 - ***action*** *(object)* — the type of action (Command or Update).
@@ -25,7 +27,9 @@ Only items are supported, as things cannot receive commands or state updates via
 - **input** *(object)*  — The original input message.
 
 ### Details
+
 This node sends actions (commands or state updates) to openHAB items:
+
 - `Command`: Sends a command to an item (e.g., turn a switch ON/OFF).
 - `Update`: Updates the state of an item directly.
 

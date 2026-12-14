@@ -18,10 +18,11 @@ Monitors the openHAB event bus and outputs events as they occur.
 - **openhab** *(object)* — The event that came in from OpenHAB.
 
 ### Details
-    
+
 This node connects to the OpenHAB event bus, and forwards all events that pass the filter.
-    
+
 Common event types include:
+
 - `ItemStateChangedEvent` - When an item's state changes
 - `ItemCommandEvent` - When a command is sent to an item
 - `GroupItemStateChangedEvent` - When a group item's state changes

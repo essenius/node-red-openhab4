@@ -209,6 +209,27 @@ describe('openhabConnection tests', function () {
             setStateSpy.restore();
         });
 
+        
+        it('should transition to CONNECTING → WAITING on 404 error', async function () {
+            const connection = createConnection.call(this);
+
+            httpRequestStub.resolves({
+                ok: false,
+                status: 404,
+                message: 'Not Found',
+            });
+            connection.startEventSource();
+            await connection.eventSource.dependencies.onError({
+                type: ERROR_TYPE.HTTP,
+                status: 404,
+            });
+            expect(connection.state).to.equal(STATE.WAITING);
+            const setStateSpy = sinon.spy(connection, '_setState');
+            connection._scheduleReconnect();
+            expect(setStateSpy.notCalled).to.be.true;
+            setStateSpy.restore();
+        });
+
         it('should not call state change if the state has not changed', async function () {
             const onStateChangeSpy = sinon.spy();
             const connection = createConnection.call(this, {}, { onStateChange: onStateChangeSpy });

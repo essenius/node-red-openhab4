@@ -72,7 +72,7 @@ I'll assume you are running Node-RED in a container. If not, adjust restart proc
 
 To reduce duplication, node documentation is maintained in the [docs](.) folder. There is a markdown file for each of the nodes, which can be viewed online
 directly. The script [build-help.js](../build-help.js) converts this format into a help section for the node's HTML file in the [nodes](../nodes) folder.
-It is run as part of the packaging process.
+It is run as part of the packaging process. Therefore, the md files start with H2 (`##`) which . 
 
 The html files in the node folder have a placeholder {{HELP}} where this section will be inserted.
 THe convention is that the markdown files use the full name `openhab4-nodeName.md` while the html files are called `nodeName.html`. The build script takes care of this mapping as well.

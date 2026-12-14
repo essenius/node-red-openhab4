@@ -1,8 +1,9 @@
 ## openhab4-get
 
 Retrieves the current state of an openHAB item on demand.
-    
+
 ### Configuration
+
 - ***Name*** *(string)* — Optional. Auto-generated from resource name if empty.
 - **Controller** *(openhab4-controller)* — The controller to connect to.
 - **Concept** *(string)* — The OpenHAB concept (items/things). Pairs with `msg.topic` (together with `Resource`).
@@ -11,6 +12,7 @@ Retrieves the current state of an openHAB item on demand.
 - **Priority** *(string)* — Whether message properties override config properties (Message First) or vice versa.
 
 ### Inputs
+
 - ***topic*** *(string)* — The address (e.g. items/itemName) of the resource to retrieve. Optional if configured in the node.
 
 ### Outputs
