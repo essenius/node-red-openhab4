@@ -1,3 +1,8 @@
+<!-- markdownlint-disable MD041 -->
+<!--
+Intentional: headings start at level 2 because level 1 is reserved
+for the generated Node-RED documentation page title.
+-->
 ## openhab4-out
 
 Sends commands or state updates to an openHAB item.
@@ -33,9 +38,9 @@ This node sends actions (commands or state updates) to openHAB items:
 - `Command`: Sends a command to an item (e.g., turn a switch ON/OFF).
 - `Update`: Updates the state of an item directly.
 
-The output is only produced on success, making it safe to use for 
-cascading — wiring the output of one openhab4-out node to the input 
-of another will only continue the chain if the previous command 
+The output is only produced on success, making it safe to use for
+cascading — wiring the output of one openhab4-out node to the input
+of another will only continue the chain if the previous command
 succeeded.
 
 At least one value for each of the pairings is required:

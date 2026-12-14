@@ -1,3 +1,8 @@
+<!-- markdownlint-disable MD041 -->
+<!--
+Intentional: headings start at level 2 because level 1 is reserved
+for the generated Node-RED documentation page title.
+-->
 ## openhab4-get
 
 Retrieves the current state of an openHAB item on demand.
@@ -20,15 +25,15 @@ Retrieves the current state of an openHAB item on demand.
 - **payload** *(string)* — The retrieved resource value.
 - **topic** *(string)* — The address (e.g. `items/itemName`) of the resource that was queried.
 - **payloadType** *(string)* — The payload type (e.g. `string`).
-- **event** *(string)* — `state` for items and `status` for things 
+- **event** *(string)* — `state` for items and `status` for things
 - **eventType** *(string)* — The type of event `ItemStateEvent` for items and `ThingStatusInfoEvent` for things.
 - **openhab** *(object)* — the retrieved resource data from OpenHAB. Note that this is a different format than the events provide.
 - **input** *(object)* — the incoming message.
 
 ### Details
 
-This node fetches the current state of an openHAB item or thing. The resource address can be specified either in the 
-`Concept`/`Resource` pair in the node configuration, or in the `msg.topic` property. The priority setting determines 
+This node fetches the current state of an openHAB item or thing. The resource address can be specified either in the
+`Concept`/`Resource` pair in the node configuration, or in the `msg.topic` property. The priority setting determines
 which takes precedence if both are provided. Use this node if you want to fetch the current state of a resource,
 rather than get notified if it changes (in which case the openhab4-in node would be better suited).
 
